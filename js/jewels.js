@@ -1,12 +1,12 @@
 const jewels = (() => {
   const images = [
-    {src: "img/hexagon_1.png", id: "hexagon_1"},
-    {src: "img/hexagon.png", id: "hexagon"},
-    {src: "img/pentagon.png", id: "pentagon"},
-    {src: "img/rhombus.png", id: "rhombus"},
-    {src: "img/sphere.png", id: "sphere"},
-    {src: "img/square.png", id: "square"},
-    {src: "img/triangle.png", id: "triangle"},
+    {src: "img/Green block.png", id: "green"},
+    {src: "img/Red block.png", id: "red"},
+    {src: "img/Turquoise block.png", id: "turquoise"},
+    {src: "img/Yellow block.png", id: "yellow"},
+    {src: "img/White block", id: "white"},
+    {src: "img/Pink block", id: "pink"},
+    {src: "img/Blue block", id: "blue"},
   ];
   const helperImages = [
     {src: "img/frame.png", id: "frame"}
